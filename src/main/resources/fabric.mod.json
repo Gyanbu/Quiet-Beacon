@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "quietbeacon",
+  "version": "${version}",
+  "name": "Quiet Beacon",
+  "description": "Beacon effects no longer show particles.",
+  "license": "MIT",
+  "environment": "*",
+  "mixins": ["quietbeacon.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  }
+}
